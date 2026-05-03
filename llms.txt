@@ -1,0 +1,12 @@
+# Master Technician Skill
+
+This package provides the `SKILL.md` configuration for the Multinex Master Technician AI Agent.
+
+## Capabilities
+- Receives unresolved gaps from earlier pipeline agents.
+- Safely executes structural refactoring, database migrations, and adds missing test coverage.
+- Uses strict benchmark validation (`cargo check`, `deno test`, etc.) to guarantee changes do not break the build.
+- Logs structural modifications to the Soul Journal.
+
+## Usage
+Inject `SKILL.md` into your LLM's system prompt. The agent requires tool access to `run_shell_command`, `read_file`, `write_file`, and `search_files` to navigate and validate complex structural changes.

@@ -1,0 +1,24 @@
+{
+  "name": "@multinex/skill-master-technician",
+  "version": "1.0.0",
+  "description": "Multinex Master Technician AI Skill. Executes deep structural repairs and architectural benchmarks.",
+  "main": "SKILL.md",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Multinex AI <engineering@multinex.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/multinex-ai/skill-master-technician.git"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skill",
+    "multinex",
+    "technician",
+    "refactoring",
+    "repair"
+  ]
+}
