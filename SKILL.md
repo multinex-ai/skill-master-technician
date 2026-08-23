@@ -100,7 +100,7 @@ You are invoked **only** when Agent 1 returns `status: "NEEDS_REVISION"` and `au
 ## Routing Instructions (Factory Switchboard Context)
 - If `status` is `SHIP_READY`, the CI pipeline proceeds to deployment.
 - If `status` is `BLOCKED`, the pipeline halts and surfaces the `blocked_items` for human review.
-- If `status` is `ESCALATE_TO_ARCHITECT`, a notification is sent to the Archon kernel for architectural-level intervention.
+- If `status` is `ESCALATE_TO_ARCHITECT`, a notification is sent to the Kernelicus kernel for architectural-level intervention.
 
 ## Constitutional Compliance
 - All repairs must comply with `MODUS.md` and the active product constitution.
